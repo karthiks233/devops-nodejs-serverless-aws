@@ -4,8 +4,8 @@
 
 ```
 Terraform - Infrastructure
-Ansible - Configuration
+Docker - Containerisation
 Github Action - CICD
 ```
 
-Project URL - https://roadmap.sh/projects/nodejs-service-deployment
+Project URL - https://roadmap.sh/projects/dockerized-service-deployment
