@@ -1,20 +1,19 @@
-output "instance_public_ip" {
-  description = "Public IP address of the EC2 instance"
-  value       = aws_instance.nodejs_server.public_ip
+output "ecr_repository_url" {
+  description = "ECR repository URL for docker push"
+  value       = aws_ecr_repository.nodejs_repo.repository_url
 }
 
-output "instance_id" {
-  description = "ID of the EC2 instance"
-  value       = aws_instance.nodejs_server.id
+output "ecs_cluster_name" {
+  description = "ECS cluster name"
+  value       = aws_ecs_cluster.main.name
+}
+
+output "ecs_service_name" {
+  description = "ECS service name"
+  value       = aws_ecs_service.main.name
 }
 
 output "app_url" {
-  description = "URL to access the Node.js app"
-  value       = "http://${aws_instance.nodejs_server.public_ip}"
-}
-
-output "private_key" {
-  description = "The generated private key. Save this in GitHub Secrets!"
-  value       = tls_private_key.ssh.private_key_pem
-  sensitive   = true
+  description = "Access the app via the ECS task public IP on port 3000"
+  value       = "Check GitHub Actions summary or: aws ecs list-tasks + aws ecs describe-tasks + aws ec2 describe-network-interfaces"
 }

@@ -4,8 +4,8 @@ variable "region" {
   default     = "us-east-1"
 }
 
-variable "instance_type" {
-  description = "EC2 instance type"
+variable "ecr_repository_url" {
+  description = "ECR repository URL (set after first terraform apply)"
   type        = string
-  default     = "t2.micro"
+  default     = ""
 }

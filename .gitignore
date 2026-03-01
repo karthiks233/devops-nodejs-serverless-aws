@@ -1,3 +1,5 @@
-.github
+
 .terraform*
 nodejs-server-key.pem
+node_modules
+terraform.tfstate*
