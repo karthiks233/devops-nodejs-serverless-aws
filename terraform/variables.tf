@@ -4,8 +4,8 @@ variable "region" {
   default     = "us-east-1"
 }
 
-variable "ecr_repository_url" {
-  description = "ECR repository URL (set after first terraform apply)"
+variable "github_repo" {
+  description = "GitHub repo in format 'owner/repo-name' for OIDC trust"
   type        = string
-  default     = ""
+  default     = "karthiks233/devops-nodejs-serverless-aws"
 }

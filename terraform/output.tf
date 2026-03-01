@@ -17,3 +17,8 @@ output "app_url" {
   description = "Access the app via the ECS task public IP on port 3000"
   value       = "Check GitHub Actions summary or: aws ecs list-tasks + aws ecs describe-tasks + aws ec2 describe-network-interfaces"
 }
+
+output "github_actions_role_arn" {
+  description = "IAM Role ARN for GitHub Actions OIDC — add this as AWS_ROLE_ARN secret in GitHub"
+  value       = aws_iam_role.github_actions_role.arn
+}
